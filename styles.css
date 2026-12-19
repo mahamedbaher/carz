@@ -83,69 +83,8 @@ body {
         gap: 10px 16px;
     }
 }
-.super {
-    background:  url(https://i.postimg.cc/zvvX5Tm7/Whats-App-Image-2026-10-27-at-7-19-55-PM.jpg);
-    background-size: cover;
-    background-position: center;
-    min-height: 650px;
-    display: flex;
-    align-items: center;
-    padding: 40px 5%;
-}
-.super-container {
-    max-width: 480px;
-}
-.super h2 {
-      font-family: "Coda", system-ui;
-      font-weight: 800;
-      font-size: 50px;
-      line-height: 1.15;
-      margin: 0 0 18px;
-      color: #F8FAFC;
-}
-.super p {
-    font-size: 20px;
-    line-height: 1.5;
-    margin: 10px 0 28px;
-    color: #94a3b8;
-}
-.btn-shop {
-    position: relative;
-    width: 220px;
-    height: 62px;
-    border: 1px solid rgba(250, 246, 240, 0.35);
-    border-radius: 40px;
-    background: rgba(239, 228, 214, 0.18);
-    backdrop-filter: blur(12px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-    overflow: hidden;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    transition: transform 0.3s ease, border-radius 0.5s ease, background-color 0.3s ease;
-}
-.btn-shop span {
-    position: relative;
-    z-index: 1;
-    color: #faf6f0;
-    font-size: 1.1rem;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-.btn-shop:hover {
-    transform: scale(1.03);
-    border-radius: 14px;
-    background: lightskyblue;
-}
-.btn-shop:hover span {
-    color: #241912;
-}
-@keyframes gloow {
-    to {
-        transform: rotate(360deg);
-    }
-}
+
+
 /*تابلت*/
 @media (max-width: 900px) {
     .super {
